@@ -1,4 +1,4 @@
-### 🧰 Basic Git Commands (Essential)
+### 🧰 Basic
 * git init          # Initialize a new repo
 * git clone <url>   # Clone a remote repo
 * git status        # Show changed files
