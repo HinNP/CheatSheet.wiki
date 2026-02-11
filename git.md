@@ -9,6 +9,13 @@
 * git pull          # Fetch + merge from remote
 * git fetch         # Download changes without merging
 
+### ⚙️ Git Configuration
+* git config --global user.name "Your Name"
+* git config --global user.email "your@email"
+* git config --global core.editor "code --wait"
+* git config --list
+
+
 ### 🌿 Branching
 * git branch                 # List branches
 * git branch <name>          # Create branch
