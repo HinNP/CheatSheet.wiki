@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CheatSheet Wiki</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <style>
+    :root { --theme-color: #2ea44f; }
+
+    /* Move sidebar to the right */
+    body { display: flex; flex-direction: row-reverse; }
+    .sidebar {
+      position: fixed !important;
+      right: 0 !important;
+      left: auto !important;
+      border-right: none !important;
+      border-left: 1px solid #eee !important;
+    }
+    .content {
+      margin-left: 0 !important;
+      margin-right: 300px !important;
+    }
+    .sidebar-toggle {
+      right: 300px !important;
+      left: auto !important;
+    }
+
+    /* New page button */
+    #new-page-btn {
+      position: fixed;
+      top: 14px;
+      right: 320px;
+      z-index: 999;
+      background: #2ea44f;
+      color: #fff;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    #new-page-btn:hover { background: #2c974b; }
+
+    /* Sidebar search box */
+    .sidebar input[type=search] {
+      width: 90%;
+      margin: 8px auto;
+      display: block;
+      padding: 5px 8px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+
+    /* Pages count label */
+    .sidebar-nav > ul::before {
+      content: 'Pages';
+      display: block;
+      font-weight: 600;
+      font-size: 13px;
+      color: #555;
+      padding: 8px 16px 4px;
+    }
+  </style>
+</head>
+<body>
+  <a id="new-page-btn" href="https://github.com/HinNP/CheatSheet/wiki/_new" target="_blank">+ New page</a>
+  <div id="app"></div>
+  <script>
+    window.$docsify = {
+      name: 'CheatSheet',
+      repo: 'https://github.com/HinNP/CheatSheet/wiki',
+      homepage: 'Home.md',
+      loadSidebar: true,
+      subMaxLevel: 2,
+      search: {
+        placeholder: 'Find a page or section...',
+        noData: 'No results.'
+      }
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+</body>
+</html>
