@@ -14,4 +14,3 @@
 
 - [Git](git) — คำสั่ง Git พื้นฐานจนถึงขั้นสูง
 - [Raspberry Pi CLI](raspberry‐pi‐cli) — คำสั่งสำหรับใช้งาน Raspberry Pi ผ่าน Terminal
-
