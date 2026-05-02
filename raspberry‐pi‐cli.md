@@ -1,5 +1,3 @@
-# Raspberry Pi CLI Shortcuts — Ultra‑Compact
-
 ## TTY / GUI
 Ctrl+Alt+F1–F6 — CLI consoles  
 Ctrl+Alt+F7 — GUI desktop
