@@ -1,2 +1,3 @@
 - **[Home](Home)**
 - **[Git](git)**
+- **[Raspberry Pi CLI](raspberry‐pi‐cli)**
