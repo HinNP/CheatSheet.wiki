@@ -1,5 +1,6 @@
 @echo off
 cd /d "%~dp0"
 echo Starting CheatSheet Wiki...
-start http://localhost:3000
-npx docsify-cli serve . --port 3000
+echo Waiting for the server to start...
+start "" cmd /d /c "timeout /t 3 /nobreak >nul & start http://localhost:3000"
+npx --yes docsify-cli serve . --port 3000
